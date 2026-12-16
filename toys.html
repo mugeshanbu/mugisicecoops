@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mugi Toys</title>
+
+    <link rel="stylesheet" href="toy.css">
+    <style>
+
+.footer {
+    background-color: #203f65;
+    color: white;
+    padding: 60px 50px 20px;
+    width: 100%;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    max-width: 1400px;
+    margin: auto;
+}
+
+.footer-brand,
+.footer-links,
+.footer-contact {
+    flex: 1;
+}
+
+.footer-brand h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+    color: #ffbd59;
+}
+
+.footer-brand p {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: block;
+}
+
+.footer-links ul {
+    display: flex;
+    flex-direction: column;
+    align-items:ce;
+    gap: 15px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.footer-links a:hover {
+    color: #ffbd59;
+}
+
+.footer-contact p {
+    font-size: 16px;
+    margin-bottom: 14px;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #607995;
+    margin-top: 40px;
+    padding-top: 20px;
+}
+
+.footer-bottom p {
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+    }
+
+    .footer-links ul {
+        flex-wrap: wrap;
+    }
+}
+
+    </style>
+
+</head>
+
+<body>
+<nav class="navbar">
+    <div class="logo">MUGI<span>TOYS</span></div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#products" class="nav-btn">Shop Now</a>
+</nav>
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <h1>Welcome to <span>Mugi Toys</span></h1>
+
+        <h2>Discover a World of Fun, Creativity and Happiness!</h2>
+
+        <p>
+            Find the perfect toys for your little ones.
+            Explore our exciting collection of creative,
+            educational and fun toys for every child.
+        </p>
+
+        <a href="#products" class="primary-btn">
+            Explore Toys
+        </a>
+
+    </div>
+
+    <div class="hero-image">
+        <img src="https://t4.ftcdn.net/jpg/05/36/96/93/360_F_536969308_ISujy0XpgP9IjFUHZK2DcBPuPzcAi6lO.jpg " alt="Colorful Toys">
+    </div>
+</section>
+<section class="about" id="about">
+
+    <h2>About Our Toy Store</h2>
+    <p class="section-description">
+        At Mugi Toys, we believe that every child deserves
+        a world full of happiness and imagination. We offer
+        a wide range of exciting, creative and high-quality
+        toys to make every childhood moment special.
+    </p>
+     <img src="https://cdn.firstcry.com/education/2022/11/06094158/Toy-Names-For-Kids.jpg" alt="Our Toy Store">
+
+</section>
+<section class="products" id="products">
+
+    <h2>Explore Our Toys</h2>
+
+    <p class="section-description">
+        Discover our amazing collection of toys designed
+        to bring happiness, creativity and endless fun.
+    </p>
+
+    <div class="product-container">
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/01/f9/b2/01f9b261783cf352aab387386fbbd248.jpg" alt="Teddy Bear">
+            <h3>Teddy Bears</h3>
+             <p>Soft and cuddly friends for every child.</p>
+             <h4>₹499</h4>
+             <a href="#contact" class="buy-btn">Buy Now</a>
+        </div>
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/42/03/69/420369850f7aa6742957b32effef27cb.jpg" alt="Toy Car">
+            <h3>Toy Cars</h3>
+            <p>Exciting cars for little racing champions.</p>
+            <h4>₹299</h4>
+            <a href="#contact" class="buy-btn">Buy Now</a>
+        </div>
+        <div class="product-card">
+            <img src="https://i.pinimg.com/1200x/61/c2/4a/61c24ad00cf28a0e23d8c13123ec41a0.jpg" alt="Building Blocks">
+            <h3>Building Blocks</h3>
+            <p>Build creativity through fun and learning.</p>
+            <h4>₹599</h4>
+            <a href="#contact" class="buy-btn">Buy Now</a>
+        </div>
+        <div class="product-card">
+            <img src="https://i.pinimg.com/736x/12/7b/eb/127beb002697660ca842cade0c29a49b.jpg   " alt="Dolls">
+            <h3>Dolls</h3>
+            <p>Beautiful dolls for endless imagination.</p>
+            <h4>₹399</h4>
+            <a href="#contact" class="buy-btn">Buy Now</a>
+        </div>
+    </div>
+</section>
+<section class="services" id="services">
+    <h2>Our Services</h2>
+    <p class="section-description">
+        We make toy shopping simple, enjoyable and convenient.
+    </p>
+    <div class="service-container">
+        <div class="service-card">
+            <div class="service-icon"></div>
+            <h3>Fast Delivery</h3>
+            <p>Get your favourite toys delivered to your doorstep.</p>
+        </div>
+         <div class="service-card">
+            <div class="service-icon"></div>
+            <h3>Gift Packaging</h3>
+            <p>Special gift packaging for your special occasions.</p>
+        </div>
+        <div class="service-card">
+            <div class="service-icon"></div>
+            <h3>Quality Products</h3>
+            <p>Enjoy quality toys designed for happy childhoods.</p>
+        </div>
+    </div>
+</section>
+<section class="choose-us">
+    <h2>Why Choose Mugi Toys?</h2>
+    <div class="choose-container">
+        <div class="choose-item">
+            <h3>100%</h3>
+            <p>Quality Products</p>
+        </div>
+        <div class="choose-item">
+            <h3>Affordable</h3>
+            <p>Best Prices</p>
+        </div>
+        <div class="choose-item">
+            <h3>Happy</h3>
+            <p>Little Customers</p>
+        </div>
+    </div>
+</section>
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p class="section-description">
+        Have questions? We would love to hear from you!
+    </p>
+    <div class="contact-container">
+        <form>
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <input type="text" placeholder="Subject">
+            <textarea placeholder="Your Message" rows="5"></textarea>
+             <button type="submit">Send Message</button>
+            </form>
+</div>
+</section>
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <h2>MUGI<span>TOYS</span></h2>
+            <p>Making Childhood More Colorful and Joyful!</p>
+            <p>Bringing happiness, creativity and fun
+            to every child's world.</p>
+        </div>
+        <div class="footer-links">
+            <h3>QUICK LINKS</h3>
+            <ul>
+                <li><a href="#home">Home</a></li><br>
+                <li><a href="#about">About</a></li><br>
+                <li><a href="#products">Products</a></li><br>
+                <li><a href="#contact">Contact</a></li><br
+            </ul>
+        </div>
+        <div class="footer-contact">
+            <h3>CONTACT US</h3>
+            <p>Email: mugitoys10@gmail.com</p>
+            <p>Phone: 9342666080</p>
+            <p>Location:pochampalli</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>© 2026 Mugi Toys. All Rights Reserved.</p>
+    </div>
+</footer>
+</body>
+</html>
